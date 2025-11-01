@@ -1,5 +1,37 @@
-# Vue 3 + TypeScript + Vite
+# Тестовое задание "Календарь"
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## 💻 Локальный запуск (без Docker)
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+Убедитесь, что установлен **Node.js 20+** и **npm**.
+
+### 1. Установить зависимости
+
+```bash
+npm install
+```
+
+### 2. Запустить в режиме разработки
+
+```bash
+npm run dev
+```
+
+Приложение будет доступно по адресу:  
+👉 [http://localhost:5173](http://localhost:5173)
+
+### 3. Собрать продакшн-версию
+
+```bash
+npm run build
+```
+
+Собранные файлы появятся в папке `dist/`.
+
+### 4. Просмотреть собранную версию
+
+```bash
+npm run preview
+```
+
+После этого приложение будет доступно по адресу:  
+👉 [http://localhost:4173](http://localhost:4173)
